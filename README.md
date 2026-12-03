@@ -12,13 +12,10 @@ An end-to-end e-commerce analytics project using the **Brazilian E-Commerce Publ
 
 A high-level view of order volume, revenue, delivery performance, customer satisfaction, and monthly business trends.
 
-![Executive Overview dashboard](images/executive-overview.webp)
 
 ### 2. Sales & Revenue Analysis
 
 Tracks revenue and order trends, average order value, products sold, and state-level revenue and late-delivery comparisons.
-
-![Sales and Revenue Analysis dashboard](images/sales-revenue-analysis.webp)
 
 ### 3. Product & Seller Performance
 
@@ -28,13 +25,9 @@ A dedicated page in the Power BI report for product and seller performance. A sc
 
 Examines review-score distribution, the relationship between delivery status and review scores, late-delivery trends, and state-level delivery performance.
 
-![Delivery and Review Analysis dashboard](images/delivery-review-analysis.webp)
-
 ### 5. Customer Analysis
 
 Explores one-time and repeat customers, customer segments, and RFM (Recency, Frequency, Monetary) analysis.
-
-![Customer Analysis dashboard](images/customer-analysis.webp)
 
 ## Dashboard KPIs
 
